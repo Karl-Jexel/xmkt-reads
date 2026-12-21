@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "257375884954",
+    "project_id": "xmkt-6cede",
+    "storage_bucket": "xmkt-6cede.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257375884954:android:962ce18ab073edf286f123",
+        "android_client_info": {
+          "package_name": "com.xmkt.books"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "257375884954-98ke3usvrrkrbnvgbjrcjhbva7o8qukb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXhI9c3XregvVZFpbD7n4gvUnkfyzHxvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "257375884954-98ke3usvrrkrbnvgbjrcjhbva7o8qukb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

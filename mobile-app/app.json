@@ -1,0 +1,31 @@
+{
+    "expo": {
+        "name": "XMKT Mobile",
+        "slug": "xmkt-mobile",
+        "version": "1.0.0",
+        "sdkVersion": "54.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.xmkt.mobile"
+        },
+        "android": {
+            "package": "com.xmkt.mobile",
+            "versionCode": 1
+        },
+        "web": {
+            "bundler": "metro"
+        },
+        "updates": {
+            "fallbackToCacheTimeout": 0
+        },
+        "runtimeVersion": {
+            "policy": "appVersion"
+        },
+        "scheme": "xmkt"
+    }
+}
